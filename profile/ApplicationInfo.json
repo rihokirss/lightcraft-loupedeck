@@ -1,0 +1,20 @@
+{
+    "$type": "Loupedeck.Service.SupportedApplicationInfo, LoupedeckService",
+    "name": "lightcraft",
+    "displayName": "LightCraft",
+    "description": "LightCraft CT",
+    "deviceType": "Loupedeck20",
+    "nativePluginName": null,
+    "hasNativePlugin": false,
+    "processOrBundleName": "lightcraft",
+    "modes": [
+        {
+            "$type": "Loupedeck.Service.ApplicationMode, LoupedeckService",
+            "name": "main",
+            "parentModeName": null,
+            "displayName": "main"
+        }
+    ],
+    "defaultProfileName": "A47F290B60D95A308B8395AF583396FE",
+    "isEnabled": true
+}

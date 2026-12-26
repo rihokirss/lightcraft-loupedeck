@@ -1,0 +1,442 @@
+{
+  "$type": "Loupedeck.Service.ApplicationProfile, LoupedeckService",
+  "name": "A47F290B60D95A308B8395AF583396FE",
+  "profileFlags": "None",
+  "displayName": "LightCraft CT",
+  "description": "Light and Curves",
+  "deviceType": "Loupedeck20",
+  "applicationName": "lightcraft",
+  "nativePluginName": null,
+  "hasNativePlugin": false,
+  "additionalNativePluginNames": [
+    "LightCraftCT"
+  ],
+  "lastModifiedTimeUtc": "2026-12-26T09:18:45.112931Z",
+  "profileSettings": {
+    "$type": "Loupedeck.DictionaryNoCase`1[[System.String, System.Private.CoreLib]], PluginApi"
+  },
+  "actionImages90": null,
+  "actionImages60": null,
+  "wheelImages": null,
+  "actionColors": null,
+  "layout": {
+    "$type": "Loupedeck.Service.ProfileLayout20, LoupedeckService",
+    "deviceType": "Loupedeck20",
+    "profileFlags": "None",
+    "layoutModes": [
+      {
+        "$type": "Loupedeck.Service.ProfileLayoutMode20, LoupedeckService",
+        "deviceType": "None",
+        "modeName": "main",
+        "parentModeName": null,
+        "actions": null,
+        "dynamicButtonPages": null,
+        "dynamicEncoderPages": null,
+        "homeWorkspaceName": "600363E11C2750F1A9176D0ABDCB2EBF",
+        "touchPages": [
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+            "name": "50A2FBED165751E48C2A244910EFB684",
+            "displayName": "LightCraft",
+            "description": null,
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@Macro___F33C2B574DE0544D83CA4E16706910CA",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@Macro___AA7CD01BD826549790929960CD83F846",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___compare",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___original",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___wb",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___auto",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___copy",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___paste",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___crop",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___pick",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___reject",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___reset",
+                "fnPressAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          }
+        ],
+        "encoderPages": [
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutEncoderPage, LoupedeckService",
+            "name": "C8F263BE7FC75CDBB61041091558AFFA",
+            "displayName": "Light",
+            "description": null,
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___light.exposure",
+                "fnPressAction": null,
+                "rotateAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___light.exposure",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___light.highlights",
+                "fnPressAction": null,
+                "rotateAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___light.highlights",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___light.whites",
+                "fnPressAction": null,
+                "rotateAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___light.whites",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___light.contrast",
+                "fnPressAction": null,
+                "rotateAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___light.contrast",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___light.shadows",
+                "fnPressAction": null,
+                "rotateAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___light.shadows",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___light.blacks",
+                "fnPressAction": null,
+                "rotateAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___light.blacks",
+                "fnRotateAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutEncoderPage, LoupedeckService",
+            "name": "605C69962EA75A1E8E83057B74378E6E",
+            "displayName": "WB & Curves",
+            "description": null,
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___wb.temp",
+                "fnPressAction": null,
+                "rotateAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___wb.temp",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___curve.highlights",
+                "fnPressAction": null,
+                "rotateAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___curve.highlights",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___curve.lights",
+                "fnPressAction": null,
+                "rotateAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___curve.lights",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___wb.tint",
+                "fnPressAction": null,
+                "rotateAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___wb.tint",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___curve.shadows",
+                "fnPressAction": null,
+                "rotateAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___curve.shadows",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___curve.darks",
+                "fnPressAction": null,
+                "rotateAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___curve.darks",
+                "fnRotateAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          }
+        ],
+        "wheelPages": [
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutWheelPage, LoupedeckService",
+            "name": "6FC16CCCEBC35E8A8C2898D99B1A4390",
+            "displayName": "Zoom",
+            "description": null,
+            "templateName": "LightCraftCT___WheelToolLightCraftZoom",
+            "parameters": {
+              "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+              "adjustment": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.EditDial___zoom",
+              "actions": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___fit"
+            }
+          }
+        ],
+        "workspaces": [
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutWorkspace20, LoupedeckService",
+            "name": "600363E11C2750F1A9176D0ABDCB2EBF",
+            "displayName": "LightCraft",
+            "description": null,
+            "touchPageNames": [
+              "50A2FBED165751E48C2A244910EFB684"
+            ],
+            "encoderPageNames": [
+              "C8F263BE7FC75CDBB61041091558AFFA",
+              "605C69962EA75A1E8E83057B74378E6E"
+            ],
+            "wheelPageNames": [
+              "6FC16CCCEBC35E8A8C2898D99B1A4390"
+            ],
+            "activationActions": []
+          }
+        ]
+      }
+    ],
+    "roundPage": {
+      "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+      "name": "B1FB27AF5473590489670BB8FC1FC6DD",
+      "displayName": "",
+      "description": null,
+      "controls": [
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___1",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___2",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___3",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___4",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___5",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        }
+      ],
+      "dynamicPageName": null,
+      "dynamicPagePluginName": null,
+      "dynamicPageNumber": 0
+    },
+    "squarePage": {
+      "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+      "name": "F9C54CE57FAA503788BF0148A7FE3849",
+      "displayName": "",
+      "description": null,
+      "controls": [
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___undo",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___prev",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___redo",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___next",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___0",
+          "fnPressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___unflag"
+        }
+      ],
+      "dynamicPageName": null,
+      "dynamicPagePluginName": null,
+      "dynamicPageNumber": 0
+    }
+  },
+  "macroCommands": [
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileMacroCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "F33C2B574DE0544D83CA4E16706910CA",
+      "displayName": "Prev Edit",
+      "description": "",
+      "groupName": "LightCraft",
+      "superGroupName": "@macro",
+      "supportedOs": "All",
+      "supportedModes": [
+        "main"
+      ],
+      "showAsSingleAction": false,
+      "actionEditorCommands": [
+        {
+          "$type": "Loupedeck.Service.MacroActionEditorCommand, LoupedeckService",
+          "name": "765B4F1F74AC54FFBF4834191BFBA3BC",
+          "templateName": "$@Generic___@KeyboardKey",
+          "actionParameters": {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib",
+            "keyboardKey": "ControlOrCommand+AltOrOption+KeyV___69534729___Ctrl+Alt+V___"
+          }
+        }
+      ],
+      "isMultiState": false,
+      "actions": [
+        "765B4F1F74AC54FFBF4834191BFBA3BC"
+      ]
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileMacroCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "AA7CD01BD826549790929960CD83F846",
+      "displayName": "Clipping",
+      "description": "",
+      "groupName": "LightCraft",
+      "superGroupName": "@macro",
+      "supportedOs": "All",
+      "supportedModes": [
+        "main"
+      ],
+      "showAsSingleAction": false,
+      "actionEditorCommands": [
+        {
+          "$type": "Loupedeck.Service.MacroActionEditorCommand, LoupedeckService",
+          "name": "37DDAEB39BCC5E1BA11B00520EF3040D",
+          "templateName": "$@Generic___@KeyboardKey",
+          "actionParameters": {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib",
+            "keyboardKey": "KeyJ___69534729___J___"
+          }
+        }
+      ],
+      "isMultiState": false,
+      "actions": [
+        "37DDAEB39BCC5E1BA11B00520EF3040D"
+      ]
+    }
+  ],
+  "macroAdjustments": [],
+  "profileCommands": [],
+  "profileAdjustments": [],
+  "conversionHistory": "",
+  "packageName": "13A6F38AE7985ADDA9F63C008E599983",
+  "packageVersion": "1.1.0",
+  "profileActions": []
+}

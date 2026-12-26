@@ -1,0 +1,12 @@
+type: plugin4
+name: LightCraftCT
+displayName: LightCraft CT
+description: LightCraft photo controls for Loupedeck CT
+pluginFileName: LightCraftCTPlugin.dll
+version: 1.1.0
+author: Riho
+minimumLoupedeckVersion: 6.4
+pluginFolderWin: bin
+supportedDevices:
+  - LoupedeckCtFamily
+
