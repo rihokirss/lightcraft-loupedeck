@@ -2,7 +2,7 @@
 
 Edit photos in [LightCraft](https://github.com/storytold/lightcraft) with six physical dials, a touch screen and a live zoom wheel. This independent Windows plugin and profile were developed with LightCraft 0.24.0 and Loupedeck 6.4.1 on a Loupedeck CT.
 
-**[Download the Windows package](https://github.com/rihokirss/lightcraft-loupedeck/releases/latest/download/LightCraft-CT-v1.1.0-Windows.zip)** · [Releases and checksums](https://github.com/rihokirss/lightcraft-loupedeck/releases)
+**[Download the Windows package](https://github.com/rihokirss/lightcraft-loupedeck/releases/latest/download/LightCraft-CT-v1.2.0-Windows.zip)** · [Releases and checksums](https://github.com/rihokirss/lightcraft-loupedeck/releases)
 
 ![Zoom wheel at Fit, 44.4%, 100% and 1600%](docs/zoom-preview.png)
 
@@ -45,11 +45,19 @@ Swipe vertically on either narrow strip to switch all six dials. Press a dial to
 
 | Button | Action |
 | --- | --- |
-| A / B | Undo / Redo |
+| Undo / Fn + Undo | Undo / Redo |
+| Save | Open the Export dialog (Shift+E) |
+| A / B | Square Grid / Detail with the Edit panel open |
 | C / D | Previous / Next photo |
 | 1–5 | Set a star rating |
 | E | Clear stars and keep the flag |
 | Fn + E | Clear the flag and keep the stars |
+
+Press **A**, select a photo with **C** or **D**, then press **B**. The selected photo opens with the Edit panel visible even if you previously closed the panel. Pressing **B** again leaves the panel open. **Save** opens the export dialog so you can review the output settings before writing a file.
+
+## Upgrading from 1.1.0
+
+Back up the profile and plugin folders listed below, including custom button colors. Exit Loupedeck, move the old folders outside the service directory, then install the complete 1.2.0 package. The new view commands require both the updated plugin and profile. Restore custom assignments selectively so the old layout does not replace the new arrow mappings.
 
 ## Troubleshooting and removal
 

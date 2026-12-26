@@ -22,7 +22,7 @@ if ($id -notmatch '^[A-F0-9]{32}$') { throw 'Unexpected profile id' }
 $p = "$profile\Profiles\$id"
 New-Item -ItemType Directory -Path "$p\metadata","$p\ActionColors" | Out-Null
 Move-Item "$profile\ProfileInfo.json","$profile\ApplicationIcon.png","$profile\ActionIcons" $p
-"type: Profile5`nname: $id`ndisplayName: LightCraft CT`nversion: 1.1.0" | Set-Content "$p\metadata\LoupedeckPackage.yaml" -Encoding ASCII
+"type: Profile5`nname: $id`ndisplayName: LightCraft CT`nversion: 1.2.0" | Set-Content "$p\metadata\LoupedeckPackage.yaml" -Encoding ASCII
 '{"additionalPluginNames":["LightCraftCT"]}' | Set-Content "$p\metadata\AdvancedInfo.json" -Encoding ASCII
 '{"buttonPages":[],"encoderPages":[]}' | Set-Content "$p\metadata\ProfilePreview.json" -Encoding ASCII
 if ($StageOnly) { Write-Output $stage; return }

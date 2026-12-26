@@ -313,32 +313,32 @@
         },
         {
           "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-          "pressAction": null,
-          "fnPressAction": null
-        },
-        {
-          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-          "pressAction": null,
-          "fnPressAction": null
-        },
-        {
-          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-          "pressAction": null,
-          "fnPressAction": null
-        },
-        {
-          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-          "pressAction": null,
-          "fnPressAction": null
-        },
-        {
-          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-          "pressAction": null,
-          "fnPressAction": null
-        },
-        {
-          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
           "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___undo",
+          "fnPressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___redo"
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$@Generic___@Macro___702BD423A2A15D539417D49BF9379385",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___grid",
           "fnPressAction": null
         },
         {
@@ -353,7 +353,7 @@
         },
         {
           "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___redo",
+          "pressAction": "$LightCraftCT___Loupedeck.LightCraftCTPlugin.PhotoKey___edit",
           "fnPressAction": null
         },
         {
@@ -430,6 +430,35 @@
       "actions": [
         "37DDAEB39BCC5E1BA11B00520EF3040D"
       ]
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileMacroCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "702BD423A2A15D539417D49BF9379385",
+      "displayName": "Export...",
+      "description": "",
+      "groupName": "LightCraft",
+      "superGroupName": "@macro",
+      "supportedOs": "All",
+      "supportedModes": [
+        "main"
+      ],
+      "showAsSingleAction": false,
+      "actionEditorCommands": [
+        {
+          "$type": "Loupedeck.Service.MacroActionEditorCommand, LoupedeckService",
+          "name": "408451802A525ED7BB52920044D2E6C9",
+          "templateName": "$@Generic___@KeyboardKey",
+          "actionParameters": {
+            "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib",
+            "keyboardKey": "Shift+KeyE___69534729___Shift+E___"
+          }
+        }
+      ],
+      "isMultiState": false,
+      "actions": [
+        "408451802A525ED7BB52920044D2E6C9"
+      ]
     }
   ],
   "macroAdjustments": [],
@@ -437,6 +466,6 @@
   "profileAdjustments": [],
   "conversionHistory": "",
   "packageName": "13A6F38AE7985ADDA9F63C008E599983",
-  "packageVersion": "1.1.0",
+  "packageVersion": "1.2.0",
   "profileActions": []
 }

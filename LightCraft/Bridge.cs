@@ -60,6 +60,8 @@ internal sealed class Bridge(int port) : IDisposable
         }
         switch(action) {
             case "reset": if(expected.HasValue && Active()==expected.Value) Exec("develop.reset",new {ids=new[]{expected.Value}}); break;
+            case "grid": Call("ui.set",new {view="squareGrid"}); break;
+            case "edit": Call("ui.set",new {view="detail",right="edit"}); break;
             case "fit": Key("0",true); break;
             case "compare": Key("Y"); break;
             case "original": Key("Backslash"); break;

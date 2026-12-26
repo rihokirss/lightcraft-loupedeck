@@ -108,7 +108,7 @@ public sealed class EditDial:PluginDynamicAdjustment {
     protected override void RunCommand(string p)=>Host.Post(p=="zoom"?"fit":p);
 }
 public sealed class PhotoKey:PluginDynamicCommand {
-    static readonly string[] keys="undo redo compare original crop auto copy paste wb pick reject reset fit next prev unflag 0 1 2 3 4 5".Split();
+    static readonly string[] keys="undo redo compare original crop auto copy paste wb pick reject reset fit grid edit next prev unflag 0 1 2 3 4 5".Split();
     public PhotoKey(){foreach(var k in keys)AddParameter(k,k,"LightCraft");}
     protected override BitmapImage GetCommandImage(string p,PluginImageSize size){
         using var stream=GetType().Assembly.GetManifestResourceStream("LightCraftCT.icons."+p+".png");
